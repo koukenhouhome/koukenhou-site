@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 // Published copy of docs/legal/privacy-policy.md in the Wakarito repository; the app links
-// here, so this path must not change.
+// here, so this path must not change. The Markdown stays byte-identical to the source (minus its
+// leading comment), so the version note lives here. When a newer version is published, archive
+// this one under src/pages/wakarito/privacy/<effective date>.astro and point the note at it.
 import { Content } from '../../legal/wakarito-privacy.md';
 ---
 
@@ -11,6 +13,7 @@ import { Content } from '../../legal/wakarito-privacy.md';
   section="works"
 >
   <div class="prose">
+    <p class="muted">本版本自 2027-01-01 起生效。2026-12-31 及以前适用的是<a href="/wakarito/privacy/2026-12-12/">2026-12-12 版</a>。</p>
     <Content />
   </div>
 </BaseLayout>
